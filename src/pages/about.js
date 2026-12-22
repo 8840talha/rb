@@ -6,7 +6,7 @@ const About = () => {
       <h1 className="text-4xl font-bold text-center text-gray-800 mb-8">About Us</h1>
 
       <p className="text-lg text-gray-700 leading-relaxed mb-6">
-        <strong>Russellen Brown</strong> is the vision of <strong>Hamza</strong>, a passionate designer and manufacturer based in <strong>Kanpur, Uttar Pradesh</strong>. With deep roots in leather craftsmanship and fashion-forward thinking, Hamza started this journey with a mission to bring premium, handcrafted <strong>shoes</strong>, <strong>bags</strong>, and <strong>accessories</strong> to modern consumers.
+        <strong>Russellen Brown</strong> is theeee vision of <strong>Hamza</strong>, a passionate designer and manufacturer based in <strong>Kanpur, Uttar Pradesh</strong>. With deep roots in leather craftsmanship and fashion-forward thinking, Hamza started this journey with a mission to bring premium, handcrafted <strong>shoes</strong>, <strong>bags</strong>, and <strong>accessories</strong> to modern consumers.
       </p>
 
       <p className="text-lg text-gray-700 leading-relaxed mb-6">
